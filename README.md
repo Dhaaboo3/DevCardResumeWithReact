@@ -171,3 +171,9 @@ The site content is seeded in code, so you can replace it without changing the f
 ## Credits
 
 The original design is the **DevCard** Bootstrap 5 template by 3rd Wave Media (https://themes.3rdwavemedia.com/). This project converts it into a full-stack application with an ASP.NET Core API and a React frontend.
+
+## Theme Preview
+
+The project theme and visual appearance are shown below:
+
+![DevCard Resume Theme Preview](images/Theme.JPG)
