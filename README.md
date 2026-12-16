@@ -4,8 +4,7 @@ A full-stack developer portfolio, resume, and blog application built with **ASP.
 
 ## Project Preview
 
-![DevCard Resume application preview](images/Theme.JPG)
-
+![DevCardResumeWithReact](images/Theme.JPG)
 ## Overview
 
 DevCard Resume is designed as a personal portfolio website for software developers. Visitors can explore professional information, browse project case studies, read blog posts, review services, and send a contact message.
