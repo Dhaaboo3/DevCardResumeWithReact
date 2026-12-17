@@ -1,13 +1,14 @@
-# DevCard Resume
+# DevCardResumeWithReact
 
 A full-stack developer portfolio, resume, and blog application built with **ASP.NET Core Web API (.NET 11)** and **React 19 + Vite 8**. The solution combines a responsive DevCard-inspired interface with a dedicated API for profile, projects, services, resume content, testimonials, and contact submissions.
 
 ## Project Preview
 
 ![DevCardResumeWithReact](images/Theme.JPG)
+
 ## Overview
 
-DevCard Resume is designed as a personal portfolio website for software developers. Visitors can explore professional information, browse project case studies, read blog posts, review services, and send a contact message.
+DevCardResumeWithReact is designed as a personal portfolio website for software developers. Visitors can explore professional information, browse project case studies, read blog posts, review services, and send a contact message.
 
 The repository contains a Visual Studio solution with an ASP.NET Core backend and a React frontend.
 
