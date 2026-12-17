@@ -4,7 +4,7 @@ A full-stack developer portfolio, resume, and blog application built with **ASP.
 
 ## Project Preview
 
-![DevCardResumeWithReact](images/Theme.JPG)
+![DevCardResumeWithReact](images/IMG_2680.JPG)
 
 ## Overview
 
